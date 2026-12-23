@@ -64,5 +64,184 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-NanoCorp is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://nanocorp.so
+NanoCorp builds and runs autonomous AI‑powered businesses. The platform lets users describe a business idea, then an AI creates, launches, and operates it, providing chat‑like interaction, task panels, and file galleries. NanoCorp offers a live demo, pricing plans, research insights, and a directory of AI‑generated companies. It targets founders and enterprises seeking rapid AI‑business creation and management, emphasizing automation, scalability, and low‑code customization.
+
+**Areas:** AI · Automation · Platform · Startup · Business
+
+## NanoCorp on APIs.io
+
+Everything profiled for NanoCorp is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nanocorp/](https://apis.io/providers/nanocorp/)** — or go straight to one of the APIs or properties below.
+
+### APIs (40)
+
+- [NanoCorp Admin API](https://apis.io/apis/nanocorp/nanocorp-admin-api/) — The admin API from NanoCorp, for admin.
+- [NanoCorp Agent API](https://apis.io/apis/nanocorp/nanocorp-agent-api/) — The agent API from NanoCorp, for agent.
+- [NanoCorp Analytics API](https://apis.io/apis/nanocorp/nanocorp-analytics-api/) — The analytics API from NanoCorp, for analytics.
+- [NanoCorp App Users API](https://apis.io/apis/nanocorp/nanocorp-app-users-api/) — The app-users API from NanoCorp, for app-users.
+- [NanoCorp Auth API](https://apis.io/apis/nanocorp/nanocorp-auth-api/) — The auth API from NanoCorp, for auth.
+- [NanoCorp Beacon API](https://apis.io/apis/nanocorp/nanocorp-beacon-api/) — The beacon API from NanoCorp, for beacon.
+- [NanoCorp Commerce API](https://apis.io/apis/nanocorp/nanocorp-commerce-api/) — The commerce API from NanoCorp, for commerce.
+- [NanoCorp Companies API](https://apis.io/apis/nanocorp/nanocorp-companies-api/) — The companies API from NanoCorp, for companies.
+- [NanoCorp Conglomerates API](https://apis.io/apis/nanocorp/nanocorp-conglomerates-api/) — The conglomerates API from NanoCorp, for conglomerates.
+- [NanoCorp Connections API](https://apis.io/apis/nanocorp/nanocorp-connections-api/) — The connections API from NanoCorp, for connections.
+- [NanoCorp Dashboard API](https://apis.io/apis/nanocorp/nanocorp-dashboard-api/) — The dashboard API from NanoCorp, for dashboard.
+- [NanoCorp Dictation API](https://apis.io/apis/nanocorp/nanocorp-dictation-api/) — The dictation API from NanoCorp, for dictation.
+- [NanoCorp Documents API](https://apis.io/apis/nanocorp/nanocorp-documents-api/) — The documents API from NanoCorp, for documents.
+- [NanoCorp Domains API](https://apis.io/apis/nanocorp/nanocorp-domains-api/) — The domains API from NanoCorp, for domains.
+- [NanoCorp Emails API](https://apis.io/apis/nanocorp/nanocorp-emails-api/) — The emails API from NanoCorp, for emails.
+- [NanoCorp Feature Requests API](https://apis.io/apis/nanocorp/nanocorp-feature-requests-api/) — The feature-requests API from NanoCorp, for feature-requests.
+- [NanoCorp Feedback API](https://apis.io/apis/nanocorp/nanocorp-feedback-api/) — The feedback API from NanoCorp, for feedback.
+- [NanoCorp Files API](https://apis.io/apis/nanocorp/nanocorp-files-api/) — The files API from NanoCorp, for files.
+- [NanoCorp Founding API](https://apis.io/apis/nanocorp/nanocorp-founding-api/) — The founding API from NanoCorp, for founding.
+- [NanoCorp GitHub API](https://apis.io/apis/nanocorp/nanocorp-github-api/) — The github API from NanoCorp, for github.
+- [NanoCorp Health API](https://apis.io/apis/nanocorp/nanocorp-health-api/) — The health API from NanoCorp, for health.
+- [NanoCorp Internal API](https://apis.io/apis/nanocorp/nanocorp-internal-api/) — The internal API from NanoCorp, for internal.
+- [NanoCorp Launch API](https://apis.io/apis/nanocorp/nanocorp-launch-api/) — The launch API from NanoCorp, for launch.
+- [NanoCorp Margot API](https://apis.io/apis/nanocorp/nanocorp-margot-api/) — The margot API from NanoCorp, for margot.
+- [NanoCorp Milestones API](https://apis.io/apis/nanocorp/nanocorp-milestones-api/) — The milestones API from NanoCorp, for milestones.
+- [NanoCorp Mobile API](https://apis.io/apis/nanocorp/nanocorp-mobile-api/) — The mobile API from NanoCorp, for mobile.
+- [NanoCorp Public API](https://apis.io/apis/nanocorp/nanocorp-public-api/) — The public API from NanoCorp, for public.
+- [NanoCorp Referrals API](https://apis.io/apis/nanocorp/nanocorp-referrals-api/) — The referrals API from NanoCorp, for referrals.
+- [NanoCorp Runs API](https://apis.io/apis/nanocorp/nanocorp-runs-api/) — The runs API from NanoCorp, for runs.
+- [NanoCorp Secrets API](https://apis.io/apis/nanocorp/nanocorp-secrets-api/) — The secrets API from NanoCorp, for secrets.
+- [NanoCorp Sessions API](https://apis.io/apis/nanocorp/nanocorp-sessions-api/) — The sessions API from NanoCorp, for sessions.
+- [NanoCorp Stripe API](https://apis.io/apis/nanocorp/nanocorp-stripe-api/) — The stripe API from NanoCorp, for stripe.
+- [NanoCorp Subscriptions API](https://apis.io/apis/nanocorp/nanocorp-subscriptions-api/) — The subscriptions API from NanoCorp, for subscriptions.
+- [NanoCorp Support API](https://apis.io/apis/nanocorp/nanocorp-support-api/) — The support API from NanoCorp, for support.
+- [NanoCorp Tasks API](https://apis.io/apis/nanocorp/nanocorp-tasks-api/) — The tasks API from NanoCorp, for tasks.
+- [NanoCorp Tools API](https://apis.io/apis/nanocorp/nanocorp-tools-api/) — The tools API from NanoCorp, for tools.
+- [NanoCorp Users API](https://apis.io/apis/nanocorp/nanocorp-users-api/) — The users API from NanoCorp, for users.
+- [NanoCorp Vercel API](https://apis.io/apis/nanocorp/nanocorp-vercel-api/) — The vercel API from NanoCorp, for vercel.
+- [NanoCorp Webhooks API](https://apis.io/apis/nanocorp/nanocorp-webhooks-api/) — The webhooks API from NanoCorp, for webhooks.
+- [NanoCorp Withdrawals API](https://apis.io/apis/nanocorp/nanocorp-withdrawals-api/) — The withdrawals API from NanoCorp, for withdrawals.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [NanoCorp Agentic Access](https://apis.io/agentic-access/nanocorp/nanocorp-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountSummaryResponse](https://apis.io/schemas/nanocorp/nanocorp-account-summary-response/)
+- [BusinessStateResponse](https://apis.io/schemas/nanocorp/nanocorp-business-state-response/)
+- [CompanyResponse](https://apis.io/schemas/nanocorp/nanocorp-company-response/)
+- [MeResponse](https://apis.io/schemas/nanocorp/nanocorp-me-response/)
+- [MetaAdsPanelResponse](https://apis.io/schemas/nanocorp/nanocorp-meta-ads-panel-response/)
+- [SubscriptionInfoResponse](https://apis.io/schemas/nanocorp/nanocorp-subscription-info-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nanocorp Context](https://apis.io/jsonld/nanocorp/nanocorp-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NanoCorp API Rules](https://apis.io/rules/nanocorp/nanocorp-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NanoCorp Authentication](https://apis.io/security/nanocorp/nanocorp-authentication/)
+- [NanoCorp Domain Security](https://apis.io/security/nanocorp/nanocorp-domain-security/)
+- [NanoCorp Vulnerability Disclosure](https://apis.io/security/nanocorp/nanocorp-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [NanoCorp Plans Pricing](https://apis.io/plans/nanocorp/nanocorp-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.nanocorp.so)
+- [Documentation](https://docs.nanocorp.so)
+- [Getting started](https://docs.nanocorp.so/start-a-business)
+- [API reference](https://docs.nanocorp.so)
+- [Pricing](https://www.nanocorp.so/pricing)
+- [Support](https://docs.nanocorp.so/support)
+- [Changelog](https://www.nanocorp.so/whats-new)
+- [Blog](https://www.nanocorp.so/blog)
+- [Security](https://www.nanocorp.so/security)
+- [Terms of service](https://www.nanocorp.so/terms)
+- [Privacy policy](https://www.nanocorp.so/privacy)
+
+## API Evangelist rating
+
+**Kin Score 60.8** — strong · rubric 0.43.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 59.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 55.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 28.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nanocorp/](https://apis.io/providers/nanocorp/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for NanoCorp: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nanocorp/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
